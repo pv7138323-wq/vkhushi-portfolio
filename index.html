@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khushi Vishwakarma | UI/UX Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; scroll-behavior: smooth; }
+    a { text-decoration: none; color: inherit; }
+
+    nav { position: fixed; top: 0; width: 100%; background: rgba(15,23,42,0.95); padding: 15px 0; z-index: 100; }
+    nav ul { display: flex; justify-content: center; gap: 30px; list-style: none; }
+    nav li:hover { color: #38bdf8; cursor: pointer; }
+
+    header { padding: 120px 20px 80px; text-align: center; }
+    header h1 { font-size: 3rem; color: #38bdf8; }
+    header p { margin-top: 10px; font-size: 1.2rem; color: #cbd5f5; }
+
+    section { padding: 80px 20px; max-width: 1100px; margin: auto; }
+    h2 { color: #38bdf8; margin-bottom: 40px; text-align: center; }
+
+    .about { text-align: center; max-width: 800px; margin: auto; }
+
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+    .card {
+      background: #020617;
+      border-radius: 18px;
+      padding: 30px;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+    .card:hover { transform: translateY(-10px); box-shadow: 0 25px 45px rgba(56,189,248,0.25); }
+    .card h3 { color: #38bdf8; margin-bottom: 10px; }
+
+    .case-study { background: #020617; border-radius: 18px; padding: 35px; margin-top: 40px; display: none; }
+    .case-study h3 { color: #38bdf8; margin-bottom: 15px; }
+    .case-study ul { margin-left: 20px; }
+
+    footer { background: #020617; text-align: center; padding: 40px 20px; color: #94a3b8; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header id="home">
+  <h1>Khushi Vishwakarma</h1>
+  <p>UI/UX Designer | IT Postgraduate Student</p>
+  <div style="margin-top:25px;display:flex;justify-content:center;gap:15px;flex-wrap:wrap;">
+    
+    <a href="#projects" style="padding:12px 20px;border-radius:10px;border:1px solid #38bdf8;color:#38bdf8;font-weight:600;">View Projects</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p class="about">
+    I am a motivated and creative IT postgraduate student specializing in UI/UX design. I enjoy transforming ideas into intuitive,
+    user-friendly digital experiences. With a strong foundation in design principles and basic IT concepts such as networking,
+    cloud fundamentals, and cybersecurity, I aim to contribute to user-centric projects while continuously learning real-world
+    product workflows.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="projects">
+    <div class="card">UI/UX Fundamentals</div>
+    <div class="card">Wireframing & Prototyping</div>
+    <div class="card">Visual Design (Color, Typography)</div>
+    <div class="card">HTML & CSS (Basic)</div>
+    <div class="card">JavaScript (Basic)</div>
+    <div class="card">SQL (Basic)</div>
+    <div class="card">Networking Fundamentals</div>
+    <div class="card">Cloud Computing Basics</div>
+    <div class="card">Cybersecurity Fundamentals</div>
+    <div class="card">IoT Concepts</div>
+  </div>
+</section>
+
+<section id="tools">
+  <h2>Tools</h2>
+  <div class="projects">
+    <div class="card">Figma</div>
+    <div class="card">Canva</div>
+    <div class="card">VS Code</div>
+    <div class="card">Microsoft Office</div>
+    <div class="card">CapCut</div>
+    <div class="card">AI Tools (ChatGPT, Perplexity)</div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience & Activities</h2>
+  <div class="case-study" style="display:block">
+    <ul>
+      <li>Modeling work for <strong>CLOTHEEO</strong> – product showcase & promotional shoots</li>
+      <li>Volunteer in multiple college events and cultural activities</li>
+      <li>Participated and awarded in inter-college dance competitions</li>
+      <li>Assisted in designing posters, brochures, and social media creatives</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="case-study" style="display:block">
+    <p><strong>M.Sc. Information Technology</strong> (2024–2026, Pursuing)<br>The Maharaja Sayajirao University of Baroda</p>
+    <p><strong>Bachelor of Computer Applications (BCA)</strong> (2021–2024)<br>Rajju Shroff Rofel University, Vapi</p>
+    <p><strong>HSC</strong> (2019–2021) – Upasana Lions English Medium School</p>
+    <p><strong>SSC</strong> (2018–2019) – Struggle English High School</p>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <div class="case-study" style="display:block">
+    <ul>
+      <li>AI for Business Professionals</li>
+      <li>Cisco Networking Basics</li>
+      <li>Introduction to Cybersecurity Awareness</li>
+      <li>Customer Experience (CX) for Business Success</li>
+      <li>Data Science & Analytics</li>
+      <li>Introduction to Digital Business Skills</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="projects">
+    <div class="card" onclick="toggleCase('nutriveo')">
+      <h3>Nutriveo – Diet Meal Plan App</h3>
+      <p>UI/UX redesign focused on healthy lifestyle planning.</p>
+    </div>
+
+    <div class="card" onclick="toggleCase('home')">
+      <h3>Home Service Provider</h3>
+      <p>Academic web project with clean, user-friendly UI.</p>
+    </div>
+  </div>
+
+  <!-- Nutriveo Case Study -->
+  <div id="nutriveo" class="case-study">
+    <h3>Nutriveo – Diet Meal Plan App (UI/UX Case Study)</h3>
+
+    <p><strong>Project Overview:</strong><br>
+    Nutriveo is a diet meal planning and nutrition tracking application designed to encourage healthy lifestyle habits through a clean and easy-to-use interface.</p>
+
+    <p><strong>Problem Statement:</strong><br>
+    Many existing diet and health apps are cluttered, overwhelming, and difficult for users to follow consistently.</p>
+
+    <p><strong>User Goal:</strong><br>
+    Users want a simple way to plan meals, understand nutrition intake, and stay consistent with healthy eating habits.</p>
+
+    <p><strong>My Role:</strong></p>
+    <ul>
+      <li>UI/UX Design</li>
+      <li>User Flow Planning</li>
+      <li>Wireframing & Prototyping (Conceptual)</li>
+      <li>Visual Design Decisions</li>
+    </ul>
+
+    <p><strong>Design Approach:</strong></p>
+    <ul>
+      <li>Focused on minimal and clean layouts</li>
+      <li>Used clear typography for readability</li>
+      <li>Organized content using cards and sections</li>
+      <li>Ensured simple navigation for first-time users</li>
+    </ul>
+
+    <p><strong>Key Design Decisions:</strong></p>
+    <ul>
+      <li>Simple meal plan structure to reduce cognitive load</li>
+      <li>Consistent color usage to represent healthy lifestyle</li>
+      <li>Spacing and alignment for better visual hierarchy</li>
+    </ul>
+
+    <p><strong>Outcome:</strong><br>
+    The final design concept results in a visually consistent, user-friendly interface that helps users plan meals and track nutrition more efficiently.</p>
+
+    <p><strong>Key Learnings:</strong></p>
+    <ul>
+      <li>Importance of simplicity in health-related apps</li>
+      <li>Designing for user motivation and clarity</li>
+      <li>Balancing aesthetics with usability</li>
+    </ul>
+
+    <p style="margin-top:20px;"><strong>Live Design Demo:</strong></p>
+    <a href="https://www.figma.com/design/p9xAcIqllqH1oInZY0moY0/Nutriveo_Wireframes--Community-?node-id=0-1&p=f&t=zs1VM5uUwy8GMym2-0" target="_blank" style="display:inline-block;margin-top:10px;padding:12px 18px;border-radius:10px;background:#38bdf8;color:#020617;font-weight:600;">View Figma Prototype</a>
+  </div>
+
+  <!-- Home Service Case Study -->
+  <div id="home" class="case-study">
+    <h3>Home Service Provider – Case Study</h3>
+    <p><strong>Overview:</strong> Web platform connecting customers with service providers.</p>
+    <p><strong>Problem:</strong> Difficulty in finding reliable home services easily.</p>
+    <p><strong>My Role:</strong></p>
+    <ul>
+      <li>Front-end UI Design</li>
+      <li>User Flow Design</li>
+    </ul>
+    <p><strong>Technologies:</strong> HTML, CSS, JavaScript, SQL</p>
+    <p><strong>Outcome:</strong> Simple and easy-to-use interface for customers and providers.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p style="text-align:center">📧 khvish738@gmail.com | 📞 7383886700</p>
+</section>
+
+<footer>
+  © 2026 Khushi Vishwakarma | UI/UX Portfolio
+</footer>
+
+<script>
+  function toggleCase(id) {
+    document.querySelectorAll('.case-study').forEach(cs => cs.style.display = 'none');
+    document.getElementById(id).style.display = 'block';
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
